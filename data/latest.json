@@ -1,11 +1,38 @@
 {
-  "updated": "2026-12-09 14:07",
-  "count": 8,
+  "updated": "2026-12-10 06:02",
+  "count": 9,
   "kb": {
-    "updated": "2026.12.09",
+    "updated": "2026.12.10",
     "data": {}
   },
   "items": [
+    {
+      "id": "lh_0000061218",
+      "src": "LH",
+      "cat": "공공분양",
+      "name": "화성동탄2 C-27블록 오피스텔 분양광고1일전",
+      "dist": "",
+      "city": "경기",
+      "loc": "경기도",
+      "ann": "2026-12-10",
+      "ss": "",
+      "se": "2026-12-17",
+      "units": 0,
+      "bld": "LH",
+      "mv": "",
+      "tier": "B",
+      "types": [
+        {
+          "a": "59.63",
+          "m2": 90.0,
+          "py": 27,
+          "u": 90,
+          "p": "청약신청전"
+        }
+      ],
+      "qual": "",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061218&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+    },
     {
       "id": "lh_0000061221",
       "src": "LH",
