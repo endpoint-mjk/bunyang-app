@@ -1,11 +1,52 @@
 {
-  "updated": "2026-12-11 01:00",
-  "count": 7,
+  "updated": "2026-12-11 17:31",
+  "count": 8,
   "kb": {
     "updated": "2026.12.11",
     "data": {}
   },
   "items": [
+    {
+      "id": "lh_0000061220",
+      "src": "LH",
+      "cat": "공공분양",
+      "name": "시흥거모 A-10블록 공공분양주택 입주자모집공고1일전",
+      "dist": "",
+      "city": "경기",
+      "loc": "경기도",
+      "ann": "2026-12-11",
+      "ss": "",
+      "se": "2027-01-05",
+      "units": 0,
+      "bld": "LH",
+      "mv": "",
+      "tier": "B",
+      "types": [
+        {
+          "a": "51.97",
+          "m2": 56.0,
+          "py": 17,
+          "u": 56,
+          "p": "청약신청전"
+        },
+        {
+          "a": "59.83",
+          "m2": 127.0,
+          "py": 38,
+          "u": 127,
+          "p": "청약신청전"
+        },
+        {
+          "a": "59.73",
+          "m2": 118.0,
+          "py": 36,
+          "u": 118,
+          "p": "청약신청전"
+        }
+      ],
+      "qual": "",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+    },
     {
       "id": "lh_0000061218",
       "src": "LH",
