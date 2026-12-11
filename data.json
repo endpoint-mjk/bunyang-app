@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10 06:02",
-  "count": 9,
+  "updated": "2026-12-11 01:00",
+  "count": 7,
   "kb": {
-    "updated": "2026.12.10",
+    "updated": "2026.12.11",
     "data": {}
   },
   "items": [
@@ -32,54 +32,6 @@
       ],
       "qual": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061218&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-    },
-    {
-      "id": "lh_0000061221",
-      "src": "LH",
-      "cat": "공공분양",
-      "name": "의정부법조타운 S3블록 공공분양주택 입주자모집공고1일전",
-      "dist": "",
-      "city": "경기",
-      "loc": "경기도",
-      "ann": "2026-12-04",
-      "ss": "",
-      "se": "2026-12-18",
-      "units": 0,
-      "bld": "LH",
-      "mv": "",
-      "tier": "B",
-      "types": [
-        {
-          "a": "59.97",
-          "m2": 269.0,
-          "py": 81,
-          "u": 269,
-          "p": "청약신청전"
-        },
-        {
-          "a": "59.92",
-          "m2": 143.0,
-          "py": 43,
-          "u": 143,
-          "p": "청약신청전"
-        },
-        {
-          "a": "81.85",
-          "m2": 86.0,
-          "py": 26,
-          "u": 86,
-          "p": "청약신청전"
-        },
-        {
-          "a": "81.88",
-          "m2": 46.0,
-          "py": 14,
-          "u": 46,
-          "p": "청약신청전"
-        }
-      ],
-      "qual": "",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
     },
     {
       "id": "lh_0000061222",
@@ -128,6 +80,54 @@
       ],
       "qual": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+    },
+    {
+      "id": "lh_0000061221",
+      "src": "LH",
+      "cat": "공공분양",
+      "name": "의정부법조타운 S3블록 공공분양주택 입주자모집공고1일전",
+      "dist": "",
+      "city": "경기",
+      "loc": "경기도",
+      "ann": "2026-12-04",
+      "ss": "",
+      "se": "2026-12-18",
+      "units": 0,
+      "bld": "LH",
+      "mv": "",
+      "tier": "B",
+      "types": [
+        {
+          "a": "59.97",
+          "m2": 269.0,
+          "py": 81,
+          "u": 269,
+          "p": "청약신청전"
+        },
+        {
+          "a": "59.92",
+          "m2": 143.0,
+          "py": 43,
+          "u": 143,
+          "p": "청약신청전"
+        },
+        {
+          "a": "81.85",
+          "m2": 86.0,
+          "py": 26,
+          "u": 86,
+          "p": "청약신청전"
+        },
+        {
+          "a": "81.88",
+          "m2": 46.0,
+          "py": 14,
+          "u": 46,
+          "p": "청약신청전"
+        }
+      ],
+      "qual": "",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
     },
     {
       "id": "lh_2015122300021169",
@@ -203,116 +203,6 @@
       ],
       "qual": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061223&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-    },
-    {
-      "id": "lh_0000061217",
-      "src": "LH",
-      "cat": "공공분양",
-      "name": "병점복합타운 주복1블록 공공분양주택 입주자모집공고1일전",
-      "dist": "",
-      "city": "경기",
-      "loc": "경기도",
-      "ann": "2026-11-26",
-      "ss": "",
-      "se": "2026-12-10",
-      "units": 0,
-      "bld": "LH",
-      "mv": "",
-      "tier": "B",
-      "types": [
-        {
-          "a": "61.98",
-          "m2": 36.0,
-          "py": 11,
-          "u": 36,
-          "p": "청약신청하기"
-        },
-        {
-          "a": "63.83",
-          "m2": 54.0,
-          "py": 16,
-          "u": 54,
-          "p": "청약신청하기"
-        },
-        {
-          "a": "65.99",
-          "m2": 78.0,
-          "py": 24,
-          "u": 78,
-          "p": "청약신청하기"
-        },
-        {
-          "a": "66.97",
-          "m2": 38.0,
-          "py": 11,
-          "u": 38,
-          "p": "청약신청하기"
-        },
-        {
-          "a": "71.88",
-          "m2": 119.0,
-          "py": 36,
-          "u": 119,
-          "p": "청약신청하기"
-        },
-        {
-          "a": "72.98",
-          "m2": 120.0,
-          "py": 36,
-          "u": 120,
-          "p": "청약신청하기"
-        },
-        {
-          "a": "72.98",
-          "m2": 120.0,
-          "py": 36,
-          "u": 120,
-          "p": "청약신청하기"
-        },
-        {
-          "a": "73.99",
-          "m2": 119.0,
-          "py": 36,
-          "u": 119,
-          "p": "청약신청하기"
-        },
-        {
-          "a": "84.81",
-          "m2": 42.0,
-          "py": 13,
-          "u": 42,
-          "p": "청약신청하기"
-        }
-      ],
-      "qual": "",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-    },
-    {
-      "id": "lh_0000061211",
-      "src": "LH",
-      "cat": "공공분양",
-      "name": "의정부우정 A-1블록 공공분양주택 잔여세대 추가입주자모집공고(순번추첨 동호지정)1일전",
-      "dist": "",
-      "city": "경기",
-      "loc": "경기도",
-      "ann": "2026-11-13",
-      "ss": "",
-      "se": "2026-12-10",
-      "units": 0,
-      "bld": "LH",
-      "mv": "",
-      "tier": "B",
-      "types": [
-        {
-          "a": "59.34",
-          "m2": 538.0,
-          "py": 163,
-          "u": 433,
-          "p": "청약신청하기"
-        }
-      ],
-      "qual": "",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061211&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
     },
     {
       "id": "lh_2015122300021006",
