@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13 15:24",
+  "updated": "2026-12-14 06:01",
   "count": 8,
   "kb": {
-    "updated": "2026.12.13",
+    "updated": "2026.12.14",
     "data": {}
   },
   "items": [
@@ -27,21 +27,21 @@
           "m2": 56.0,
           "py": 17,
           "u": 56,
-          "p": "청약신청전"
+          "p": "정정"
         },
         {
           "a": "59.83",
           "m2": 127.0,
           "py": 38,
           "u": 127,
-          "p": "청약신청전"
+          "p": "정정"
         },
         {
           "a": "59.73",
           "m2": 118.0,
           "py": 36,
           "u": 118,
-          "p": "청약신청전"
+          "p": "정정"
         }
       ],
       "qual": "",
@@ -73,54 +73,6 @@
       ],
       "qual": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061218&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-    },
-    {
-      "id": "lh_0000061222",
-      "src": "LH",
-      "cat": "공공분양",
-      "name": "의정부법조타운 S1블록 공공분양주택 입주자모집공고1일전",
-      "dist": "",
-      "city": "경기",
-      "loc": "경기도",
-      "ann": "2026-12-04",
-      "ss": "",
-      "se": "2026-12-18",
-      "units": 0,
-      "bld": "LH",
-      "mv": "",
-      "tier": "B",
-      "types": [
-        {
-          "a": "59.97",
-          "m2": 193.0,
-          "py": 58,
-          "u": 193,
-          "p": "청약신청전"
-        },
-        {
-          "a": "59.92",
-          "m2": 73.0,
-          "py": 22,
-          "u": 73,
-          "p": "청약신청전"
-        },
-        {
-          "a": "74.9",
-          "m2": 38.0,
-          "py": 11,
-          "u": 38,
-          "p": "청약신청전"
-        },
-        {
-          "a": "84.97",
-          "m2": 50.0,
-          "py": 15,
-          "u": 50,
-          "p": "청약신청전"
-        }
-      ],
-      "qual": "",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
     },
     {
       "id": "lh_0000061221",
@@ -169,6 +121,54 @@
       ],
       "qual": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+    },
+    {
+      "id": "lh_0000061222",
+      "src": "LH",
+      "cat": "공공분양",
+      "name": "의정부법조타운 S1블록 공공분양주택 입주자모집공고1일전",
+      "dist": "",
+      "city": "경기",
+      "loc": "경기도",
+      "ann": "2026-12-04",
+      "ss": "",
+      "se": "2026-12-18",
+      "units": 0,
+      "bld": "LH",
+      "mv": "",
+      "tier": "B",
+      "types": [
+        {
+          "a": "59.97",
+          "m2": 193.0,
+          "py": 58,
+          "u": 193,
+          "p": "청약신청전"
+        },
+        {
+          "a": "59.92",
+          "m2": 73.0,
+          "py": 22,
+          "u": 73,
+          "p": "청약신청전"
+        },
+        {
+          "a": "74.9",
+          "m2": 38.0,
+          "py": 11,
+          "u": 38,
+          "p": "청약신청전"
+        },
+        {
+          "a": "84.97",
+          "m2": 50.0,
+          "py": 15,
+          "u": 50,
+          "p": "청약신청전"
+        }
+      ],
+      "qual": "",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
     },
     {
       "id": "lh_2015122300021169",
