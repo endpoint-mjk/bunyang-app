@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16 01:50",
-  "count": 8,
+  "updated": "2026-12-16 13:06",
+  "count": 7,
   "kb": {
     "updated": "2026.12.16",
     "data": {}
@@ -229,40 +229,6 @@
       ],
       "qual": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021169&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027"
-    },
-    {
-      "id": "lh_0000061223",
-      "src": "LH",
-      "cat": "공공분양",
-      "name": "울산태화강변 A-2BL 공공분양주택 잔여세대 추가 입주자모집공고1일전",
-      "dist": "",
-      "city": "",
-      "loc": "울산태화강변 A-2BL 공공분양주택 잔여세대 추가 입주자모집공고1일전",
-      "ann": "2026-12-01",
-      "ss": "",
-      "se": "2026-12-16",
-      "units": 435,
-      "bld": "LH",
-      "mv": "",
-      "tier": "C",
-      "types": [
-        {
-          "a": "59.73",
-          "m2": 75.0,
-          "py": 23,
-          "u": 15,
-          "p": "청약신청하기"
-        },
-        {
-          "a": "59.93",
-          "m2": 38.0,
-          "py": 11,
-          "u": 8,
-          "p": "청약신청하기"
-        }
-      ],
-      "qual": "",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061223&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
     },
     {
       "id": "lh_2015122300021006",
