@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22 18:39",
-  "count": 5,
+  "updated": "2026-12-23 00:07",
+  "count": 4,
   "kb": {
-    "updated": "2026.12.22",
+    "updated": "2026.12.23",
     "data": {}
   },
   "items": [
@@ -147,33 +147,6 @@
       ],
       "qual": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021169&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027"
-    },
-    {
-      "id": "lh_2015122300021006",
-      "src": "LH",
-      "cat": "공공분양",
-      "name": "중동 경남아너스빌 잔여세대 일반매각 공고(선착순)1일전",
-      "dist": "",
-      "city": "",
-      "loc": "부산광역시",
-      "ann": "2026-11-06",
-      "ss": "",
-      "se": "2026-12-23",
-      "units": 0,
-      "bld": "LH",
-      "mv": "",
-      "tier": "C",
-      "types": [
-        {
-          "a": "39.6602",
-          "m2": 8.0,
-          "py": 2,
-          "u": 8,
-          "p": "-"
-        }
-      ],
-      "qual": "",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021006&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027"
     }
   ]
 }
