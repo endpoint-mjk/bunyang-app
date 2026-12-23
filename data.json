@@ -1,11 +1,30 @@
 {
-  "updated": "2026-12-23 00:07",
-  "count": 4,
+  "updated": "2026-12-23 08:14",
+  "count": 5,
   "kb": {
     "updated": "2026.12.23",
     "data": {}
   },
   "items": [
+    {
+      "id": "sh_315430",
+      "src": "SH",
+      "cat": "공공분양",
+      "name": "2026년 3차 임대상가 재공급 모집공고",
+      "dist": "",
+      "city": "서울",
+      "loc": "서울",
+      "ann": "2026-12-23",
+      "ss": "",
+      "se": "",
+      "units": 1,
+      "bld": "SH",
+      "mv": "",
+      "tier": "B",
+      "types": [],
+      "qual": "",
+      "url": "https://www.i-sh.co.kr"
+    },
     {
       "id": "sh_315273",
       "src": "SH",
