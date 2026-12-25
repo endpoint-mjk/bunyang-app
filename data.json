@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 12:59",
-  "count": 3,
+  "updated": "2026-12-25 19:31",
+  "count": 6,
   "kb": {
     "updated": "2026.12.25",
     "data": {}
@@ -62,6 +62,129 @@
       "types": [],
       "qual": "",
       "url": "https://www.i-sh.co.kr"
+    },
+    {
+      "id": "lh_0000061235",
+      "src": "LH",
+      "cat": "공공분양",
+      "name": "수원당수 B-3블록 공공분양주택 입주자모집공고1일전",
+      "dist": "",
+      "city": "경기",
+      "loc": "경기도",
+      "ann": "2026-12-18",
+      "ss": "",
+      "se": "2026-12-30",
+      "units": 0,
+      "bld": "LH",
+      "mv": "",
+      "tier": "B",
+      "types": [
+        {
+          "a": "59.98",
+          "m2": 146.0,
+          "py": 44,
+          "u": 146,
+          "p": "정정"
+        },
+        {
+          "a": "74.95",
+          "m2": 150.0,
+          "py": 45,
+          "u": 150,
+          "p": "정정"
+        },
+        {
+          "a": "84.77",
+          "m2": 98.0,
+          "py": 30,
+          "u": 98,
+          "p": "정정"
+        }
+      ],
+      "qual": "",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061235&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+    },
+    {
+      "id": "lh_0000061220",
+      "src": "LH",
+      "cat": "공공분양",
+      "name": "시흥거모 A-10블록 공공분양주택 입주자모집공고1일전",
+      "dist": "",
+      "city": "경기",
+      "loc": "경기도",
+      "ann": "2026-12-11",
+      "ss": "",
+      "se": "2027-01-05",
+      "units": 0,
+      "bld": "LH",
+      "mv": "",
+      "tier": "B",
+      "types": [
+        {
+          "a": "51.97",
+          "m2": 56.0,
+          "py": 17,
+          "u": 56,
+          "p": "정정"
+        },
+        {
+          "a": "59.83",
+          "m2": 127.0,
+          "py": 38,
+          "u": 127,
+          "p": "정정"
+        },
+        {
+          "a": "59.73",
+          "m2": 118.0,
+          "py": 36,
+          "u": 118,
+          "p": "정정"
+        }
+      ],
+      "qual": "",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+    },
+    {
+      "id": "lh_2015122300021169",
+      "src": "LH",
+      "cat": "공공분양",
+      "name": "포항권 미분양매입 잔여세대 선착순 일반매각 공고1일전",
+      "dist": "",
+      "city": "",
+      "loc": "경상북도",
+      "ann": "2026-12-04",
+      "ss": "",
+      "se": "2027-10-31",
+      "units": 0,
+      "bld": "LH",
+      "mv": "",
+      "tier": "C",
+      "types": [
+        {
+          "a": "84.9052",
+          "m2": 11.0,
+          "py": 3,
+          "u": 11,
+          "p": "-"
+        },
+        {
+          "a": "84.814",
+          "m2": 27.0,
+          "py": 8,
+          "u": 14,
+          "p": "-"
+        },
+        {
+          "a": "84.8103",
+          "m2": 20.0,
+          "py": 6,
+          "u": 12,
+          "p": "-"
+        }
+      ],
+      "qual": "",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021169&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027"
     }
   ]
 }
