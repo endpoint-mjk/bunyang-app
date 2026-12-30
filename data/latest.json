@@ -1,11 +1,30 @@
 {
-  "updated": "2026-12-29 22:00",
-  "count": 4,
+  "updated": "2026-12-30 02:33",
+  "count": 5,
   "kb": {
-    "updated": "2026.12.29",
+    "updated": "2026.12.30",
     "data": {}
   },
   "items": [
+    {
+      "id": "sh_315648",
+      "src": "SH",
+      "cat": "공공분양",
+      "name": "2026 가든파이브 라이프동 잔여상가(업무시설) 1차 분양공고",
+      "dist": "",
+      "city": "서울",
+      "loc": "서울",
+      "ann": "2026-12-30",
+      "ss": "",
+      "se": "",
+      "units": 0,
+      "bld": "SH",
+      "mv": "",
+      "tier": "B",
+      "types": [],
+      "qual": "",
+      "url": "https://www.i-sh.co.kr"
+    },
     {
       "id": "sh_315402",
       "src": "SH",
@@ -81,29 +100,7 @@
       "bld": "LH",
       "mv": "",
       "tier": "B",
-      "types": [
-        {
-          "a": "51.97",
-          "m2": 56.0,
-          "py": 17,
-          "u": 56,
-          "p": "정정"
-        },
-        {
-          "a": "59.83",
-          "m2": 127.0,
-          "py": 38,
-          "u": 127,
-          "p": "정정"
-        },
-        {
-          "a": "59.73",
-          "m2": 118.0,
-          "py": 36,
-          "u": 118,
-          "p": "정정"
-        }
-      ],
+      "types": [],
       "qual": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
     },
@@ -122,29 +119,7 @@
       "bld": "LH",
       "mv": "",
       "tier": "C",
-      "types": [
-        {
-          "a": "84.9052",
-          "m2": 11.0,
-          "py": 3,
-          "u": 11,
-          "p": "-"
-        },
-        {
-          "a": "84.814",
-          "m2": 27.0,
-          "py": 8,
-          "u": 14,
-          "p": "-"
-        },
-        {
-          "a": "84.8103",
-          "m2": 20.0,
-          "py": 6,
-          "u": 12,
-          "p": "-"
-        }
-      ],
+      "types": [],
       "qual": "",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021169&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027"
     }
